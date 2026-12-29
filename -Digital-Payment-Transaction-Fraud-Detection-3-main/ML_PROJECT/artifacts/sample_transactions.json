@@ -1,0 +1,116 @@
+{
+  "fraud_samples": [
+    {
+      "amount": 368.59,
+      "transaction_hour": 3,
+      "merchant_category": "Clothing",
+      "foreign_transaction": 0,
+      "location_mismatch": 1,
+      "device_trust_score": 25,
+      "velocity_last_24h": 3,
+      "cardholder_age": 44,
+      "is_fraud": 1
+    },
+    {
+      "amount": 42.9,
+      "transaction_hour": 0,
+      "merchant_category": "Grocery",
+      "foreign_transaction": 1,
+      "location_mismatch": 0,
+      "device_trust_score": 32,
+      "velocity_last_24h": 1,
+      "cardholder_age": 62,
+      "is_fraud": 1
+    },
+    {
+      "amount": 340.52,
+      "transaction_hour": 1,
+      "merchant_category": "Food",
+      "foreign_transaction": 1,
+      "location_mismatch": 0,
+      "device_trust_score": 29,
+      "velocity_last_24h": 1,
+      "cardholder_age": 31,
+      "is_fraud": 1
+    },
+    {
+      "amount": 180.29,
+      "transaction_hour": 3,
+      "merchant_category": "Food",
+      "foreign_transaction": 1,
+      "location_mismatch": 1,
+      "device_trust_score": 33,
+      "velocity_last_24h": 2,
+      "cardholder_age": 33,
+      "is_fraud": 1
+    },
+    {
+      "amount": 352.32,
+      "transaction_hour": 2,
+      "merchant_category": "Food",
+      "foreign_transaction": 1,
+      "location_mismatch": 0,
+      "device_trust_score": 31,
+      "velocity_last_24h": 2,
+      "cardholder_age": 37,
+      "is_fraud": 1
+    }
+  ],
+  "normal_samples": [
+    {
+      "amount": 485.82,
+      "transaction_hour": 17,
+      "merchant_category": "Grocery",
+      "foreign_transaction": 0,
+      "location_mismatch": 0,
+      "device_trust_score": 39,
+      "velocity_last_24h": 3,
+      "cardholder_age": 26,
+      "is_fraud": 0
+    },
+    {
+      "amount": 122.56,
+      "transaction_hour": 9,
+      "merchant_category": "Grocery",
+      "foreign_transaction": 0,
+      "location_mismatch": 0,
+      "device_trust_score": 87,
+      "velocity_last_24h": 5,
+      "cardholder_age": 45,
+      "is_fraud": 0
+    },
+    {
+      "amount": 252.39,
+      "transaction_hour": 10,
+      "merchant_category": "Food",
+      "foreign_transaction": 0,
+      "location_mismatch": 0,
+      "device_trust_score": 48,
+      "velocity_last_24h": 3,
+      "cardholder_age": 55,
+      "is_fraud": 0
+    },
+    {
+      "amount": 180.51,
+      "transaction_hour": 20,
+      "merchant_category": "Travel",
+      "foreign_transaction": 0,
+      "location_mismatch": 0,
+      "device_trust_score": 50,
+      "velocity_last_24h": 0,
+      "cardholder_age": 57,
+      "is_fraud": 0
+    },
+    {
+      "amount": 60.54,
+      "transaction_hour": 14,
+      "merchant_category": "Food",
+      "foreign_transaction": 0,
+      "location_mismatch": 0,
+      "device_trust_score": 36,
+      "velocity_last_24h": 2,
+      "cardholder_age": 62,
+      "is_fraud": 0
+    }
+  ]
+}

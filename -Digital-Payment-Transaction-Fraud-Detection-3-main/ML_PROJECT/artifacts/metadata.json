@@ -1,0 +1,151 @@
+{
+  "dataset_file": "credit_card_fraud_10k.csv",
+  "target_column": "is_fraud",
+  "id_columns_excluded": [
+    "transaction_id"
+  ],
+  "feature_columns": [
+    "amount",
+    "transaction_hour",
+    "merchant_category",
+    "foreign_transaction",
+    "location_mismatch",
+    "device_trust_score",
+    "velocity_last_24h",
+    "cardholder_age"
+  ],
+  "feature_groups": {
+    "skewed_numeric": [
+      "amount"
+    ],
+    "regular_numeric": [
+      "transaction_hour",
+      "foreign_transaction",
+      "location_mismatch",
+      "device_trust_score",
+      "velocity_last_24h",
+      "cardholder_age"
+    ],
+    "categorical": [
+      "merchant_category"
+    ]
+  },
+  "feature_schema": [
+    {
+      "name": "amount",
+      "kind": "float",
+      "min": 0.0,
+      "max": 1471.04,
+      "median": 122.095,
+      "mean": 175.94984899999997
+    },
+    {
+      "name": "transaction_hour",
+      "kind": "int",
+      "min": 0.0,
+      "max": 23.0,
+      "median": 12.0,
+      "mean": 11.5933
+    },
+    {
+      "name": "merchant_category",
+      "kind": "categorical",
+      "categories": [
+        "Clothing",
+        "Electronics",
+        "Food",
+        "Grocery",
+        "Travel"
+      ],
+      "default": "Food"
+    },
+    {
+      "name": "foreign_transaction",
+      "kind": "binary",
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.0978
+    },
+    {
+      "name": "location_mismatch",
+      "kind": "binary",
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.0857
+    },
+    {
+      "name": "device_trust_score",
+      "kind": "int",
+      "min": 25.0,
+      "max": 99.0,
+      "median": 62.0,
+      "mean": 61.7989
+    },
+    {
+      "name": "velocity_last_24h",
+      "kind": "int",
+      "min": 0.0,
+      "max": 9.0,
+      "median": 2.0,
+      "mean": 2.0089
+    },
+    {
+      "name": "cardholder_age",
+      "kind": "int",
+      "min": 18.0,
+      "max": 69.0,
+      "median": 44.0,
+      "mean": 43.4687
+    }
+  ],
+  "cleaning_report": {
+    "initial_rows": 10000,
+    "initial_cols": 10,
+    "rows_after_cleaning": 10000,
+    "duplicates_removed": 0,
+    "missing_values_before": {
+      "transaction_id": 0,
+      "amount": 0,
+      "transaction_hour": 0,
+      "merchant_category": 0,
+      "foreign_transaction": 0,
+      "location_mismatch": 0,
+      "device_trust_score": 0,
+      "velocity_last_24h": 0,
+      "cardholder_age": 0,
+      "is_fraud": 0
+    },
+    "missing_total_before": 0,
+    "stratified_sampled": false
+  },
+  "class_distribution": {
+    "normal_count": 9849,
+    "fraud_count": 151,
+    "fraud_percentage": 1.51
+  },
+  "split_info": {
+    "train_rows": 8000,
+    "test_rows": 2000,
+    "train_fraud_count": 121,
+    "test_fraud_count": 30
+  },
+  "eda_plots": [
+    {
+      "filename": "class_imbalance.png",
+      "title": "Class Imbalance Distribution",
+      "caption": "Fraudulent transactions account for 151 of 10,000 records (1.51%), highlighting strong class imbalance."
+    },
+    {
+      "filename": "feature_distribution.png",
+      "title": "Transaction Amount & Device Trust Distributions",
+      "caption": "Transaction amounts are right-skewed (handled via log1p + RobustScaler), while fraudulent transactions concentrate at lower device trust scores."
+    },
+    {
+      "filename": "correlation_heatmap.png",
+      "title": "Numeric Feature Correlation Heatmap",
+      "caption": "Correlation matrix across numeric predictors and the fraud target, revealing risk relationships with foreign transactions, location mismatches, velocity, and device trust."
+    }
+  ]
+}
